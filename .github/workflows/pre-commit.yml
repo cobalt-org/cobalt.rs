@@ -27,6 +27,6 @@ jobs:
       with:
         persist-credentials: false
     - name: prek
-      uses: j178/prek-action@0bb87d7f00b0c99306c8bcb8b8beba1eb581c037 # v1.1.1
+      uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
       with:
         prek-version: 'v0.5.12'
