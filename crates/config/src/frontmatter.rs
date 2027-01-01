@@ -236,6 +236,14 @@ impl fmt::Display for ExplicitPermalink {
     }
 }
 
+impl std::str::FromStr for ExplicitPermalink {
+    type Err = &'static str;
+
+    fn from_str(value: &str) -> Result<Self, Self::Err> {
+        Self::try_from(value)
+    }
+}
+
 impl TryFrom<&str> for ExplicitPermalink {
     type Error = &'static str;
 
